@@ -116,7 +116,7 @@ currently:
 
 <tr>
   <td width="50%" valign="top">
-    <img src="./assets/icon-typescript.svg" width="90" align="left" style="margin-right: 15px;" alt="TypeScript">
+    <img src="./assets/icon-docker.svg" width="90" align="left" style="margin-right: 15px;" alt="Docker">
     <a href="https://github.com/karthik5033/HelixSign" style="text-decoration: none; font-size: 16px;"><b>HelixSign</b></a><br>
     <span style="font-size: 13px; color: #c9d1d9;">Synthetic Biology Security</span><br>
     <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Adversarial steganography and provenance verification framework built for synthetic biology.</p>
@@ -135,7 +135,7 @@ currently:
 
 <tr>
   <td width="50%" valign="top">
-    <img src="./assets/icon-pytorch.svg" width="90" align="left" style="margin-right: 15px;" alt="PyTorch">
+    <img src="./assets/icon-tensorflow.svg" width="90" align="left" style="margin-right: 15px;" alt="TensorFlow">
     <a href="https://github.com/karthik5033/EchoSense" style="text-decoration: none; font-size: 16px;"><b>EchoSense</b></a>
     <a href="https://frontend-omega-gray-44.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
     <span style="font-size: 13px; color: #c9d1d9;">Topological ML Acoustic Detection</span><br>
@@ -144,7 +144,7 @@ currently:
     <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; Machine Learning</span>
   </td>
   <td width="50%" valign="top">
-    <img src="./assets/icon-prisma.svg" width="90" align="left" style="margin-right: 15px;" alt="Prisma">
+    <img src="./assets/icon-html5.svg" width="90" align="left" style="margin-right: 15px;" alt="HTML5">
     <a href="https://github.com/karthik5033/CodeRed-Blue-t30" style="text-decoration: none; font-size: 16px;"><b>AvatarFlowX</b></a>
     <a href="https://avtarflow-x-ten.vercel.app/"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
     <span style="font-size: 13px; color: #c9d1d9;">Draw Flowcharts → AI Generates Web Apps</span><br>
@@ -177,7 +177,7 @@ currently:
 
 <tr>
   <td width="50%" valign="top">
-    <img src="./assets/icon-typescript.svg" width="90" align="left" style="margin-right: 15px;" alt="TypeScript">
+    <img src="./assets/icon-numpy.svg" width="90" align="left" style="margin-right: 15px;" alt="NumPy">
     <a href="https://github.com/karthik5033/AstraSky" style="text-decoration: none; font-size: 16px;"><b>AstraSky</b></a>
     <a href="https://swm-digital-twin.vercel.app/"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
     <span style="font-size: 13px; color: #c9d1d9;">Waste Ecosystem Simulation</span><br>
@@ -330,20 +330,24 @@ currently:
 
 <br/><br/>
 
-<!-- STREAK STATS -->
-<img src="./assets/custom-streak.svg?v=1796134718686" width="70%"/>
+<!-- STREAK STATS & LEETCODE STATS -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+  <td width="50%" align="center" valign="middle">
+    <img src="./assets/custom-streak.svg?v=1796134718686" width="98%" alt="GitHub Streak"/>
+  </td>
+  <td width="50%" align="center" valign="middle">
+    <a href="https://leetcode.com/u/karthik5033/" target="_blank">
+      <img src="https://leetcard.jacoblin.cool/karthik5033?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="98%"/>
+    </a>
+  </td>
+</tr>
+</table>
 
 <br/><br/>
 
 <!-- ACTIVITY GRAPH (locally generated from real GitHub data) -->
 <img src="./assets/custom-activity.svg?v=1796134718686" width="95%"/>
-
-<br/><br/>
-
-<!-- LEETCODE STATS -->
-<a href="https://leetcode.com/u/karthik5033/" target="_blank">
-  <img src="https://leetcard.jacoblin.cool/karthik5033?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="70%"/>
-</a>
 
 </div>
 
@@ -371,6 +375,24 @@ currently:
 </a>
 <a href="mailto:karthik5033@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+<a href="https://karthik5033.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-FFD93D?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/karthikkp5033/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://x.com/karthik5033" target="_blank">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+</a>
+<a href="https://leetcode.com/u/karthik5033/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://www.kaggle.com/karthikkp5033" target="_blank">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+</a>
+<a href="https://www.deep-ml.com/profile/fQKbNKSJXMfyUQtzUWGQD6nkfZg2" target="_blank">
+<img src="https://img.shields.io/badge/DeepML-58A6FF?style=for-the-badge&logo=python&logoColor=white" alt="DeepML"/>
 </a>
 
 <br/><br/>
