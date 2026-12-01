@@ -723,6 +723,126 @@ function generateActivitySVG(user) {
 </svg>`;
 }
 
+async function fetchLeetCodeStats(username = USERNAME) {
+  const query = `query getUserProfile($username: String!) {
+    allQuestionsCount { difficulty count }
+    matchedUser(username: $username) {
+      username
+      profile { ranking }
+      submitStats: submitStatsGlobal {
+        acSubmissionNum { difficulty count }
+      }
+    }
+  }`;
+
+  const res = await fetch("https://leetcode.com/graphql", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0",
+    },
+    body: JSON.stringify({ query, variables: { username } }),
+  });
+
+  if (!res.ok) throw new Error(`LeetCode HTTP ${res.status}`);
+  const json = await res.json();
+  if (!json.data || !json.data.matchedUser) {
+    throw new Error("Missing LeetCode user data.");
+  }
+  return json.data;
+}
+
+function generateLeetCodeSVG(data, username = USERNAME) {
+  const totals = {};
+  for (const item of data.allQuestionsCount || []) {
+    totals[item.difficulty] = item.count;
+  }
+  const solved = {};
+  for (const item of data.matchedUser.submitStats.acSubmissionNum || []) {
+    solved[item.difficulty] = item.count;
+  }
+
+  const allSolved = solved.All || 0;
+  const easySolved = solved.Easy || 0;
+  const medSolved = solved.Medium || 0;
+  const hardSolved = solved.Hard || 0;
+
+  const easyTotal = totals.Easy || 850;
+  const medTotal = totals.Medium || 1800;
+  const hardTotal = totals.Hard || 800;
+  const allTotal = totals.All || (easyTotal + medTotal + hardTotal);
+
+  const ranking = data.matchedUser.profile?.ranking;
+  const rankText = ranking ? `#${Number(ranking).toLocaleString("en-US")}` : "N/A";
+
+  // Donut ring geometry (radius = 48, circumference = 2 * PI * 48 ≈ 301.59)
+  const r = 48;
+  const circ = 2 * Math.PI * r;
+  const totalForRing = Math.max(allSolved, 1);
+  const easyArc = (easySolved / totalForRing) * circ;
+  const medArc = (medSolved / totalForRing) * circ;
+  const hardArc = (hardSolved / totalForRing) * circ;
+
+  const easyOffset = 0;
+  const medOffset = -easyArc;
+  const hardOffset = -(easyArc + medArc);
+
+  const barWidth = 240;
+  const easyBarW = Math.max(4, Math.round((easySolved / Math.max(easyTotal, 1)) * barWidth));
+  const medBarW = Math.max(4, Math.round((medSolved / Math.max(medTotal, 1)) * barWidth));
+  const hardBarW = Math.max(4, Math.round((hardSolved / Math.max(hardTotal, 1)) * barWidth));
+
+  return `<svg width="620" height="205" viewBox="0 0 620 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="618" height="203" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="34" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700" fill="#FFD93D">LeetCode Stats</text>
+  <text x="152" y="34" font-family="'Fira Code', monospace" font-size="12" fill="#8b949e">@${username}</text>
+
+  <rect x="448" y="16" width="148" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="522" y="33" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11" font-weight="600" fill="#58a6ff">Rank ${rankText}</text>
+
+  <line x1="24" y1="50" x2="596" y2="50" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Donut Ring -->
+  <g transform="translate(115, 128)">
+    <circle cx="0" cy="0" r="${r}" fill="none" stroke="#161b22" stroke-width="10"/>
+    <circle cx="0" cy="0" r="${r}" fill="none" stroke="#00b8a3" stroke-width="10"
+      stroke-dasharray="${easyArc.toFixed(2)} ${circ.toFixed(2)}" stroke-dashoffset="${easyOffset.toFixed(2)}"
+      transform="rotate(-90)" stroke-linecap="butt"/>
+    <circle cx="0" cy="0" r="${r}" fill="none" stroke="#ffc01e" stroke-width="10"
+      stroke-dasharray="${medArc.toFixed(2)} ${circ.toFixed(2)}" stroke-dashoffset="${medOffset.toFixed(2)}"
+      transform="rotate(-90)" stroke-linecap="butt"/>
+    <circle cx="0" cy="0" r="${r}" fill="none" stroke="#ff375f" stroke-width="10"
+      stroke-dasharray="${hardArc.toFixed(2)} ${circ.toFixed(2)}" stroke-dashoffset="${hardOffset.toFixed(2)}"
+      transform="rotate(-90)" stroke-linecap="butt"/>
+    <text x="0" y="4" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="24" font-weight="700" fill="#e6edf3">${allSolved}</text>
+    <text x="0" y="21" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="10" fill="#8b949e">/ ${allTotal} Solved</text>
+  </g>
+
+  <!-- Difficulty Bars -->
+  <g transform="translate(220, 74)">
+    <!-- Easy -->
+    <text x="0" y="14" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#00b8a3">Easy</text>
+    <text x="372" y="14" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" font-weight="600" fill="#e6edf3">${easySolved} <tspan fill="#8b949e" font-weight="400">/ ${easyTotal}</tspan></text>
+    <rect x="0" y="22" width="372" height="8" rx="4" fill="#161b22"/>
+    <rect x="0" y="22" width="${Math.round((easyBarW / barWidth) * 372)}" height="8" rx="4" fill="#00b8a3"/>
+
+    <!-- Medium -->
+    <text x="0" y="54" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#ffc01e">Medium</text>
+    <text x="372" y="54" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" font-weight="600" fill="#e6edf3">${medSolved} <tspan fill="#8b949e" font-weight="400">/ ${medTotal}</tspan></text>
+    <rect x="0" y="62" width="372" height="8" rx="4" fill="#161b22"/>
+    <rect x="0" y="62" width="${Math.round((medBarW / barWidth) * 372)}" height="8" rx="4" fill="#ffc01e"/>
+
+    <!-- Hard -->
+    <text x="0" y="94" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#ff375f">Hard</text>
+    <text x="372" y="94" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" font-weight="600" fill="#e6edf3">${hardSolved} <tspan fill="#8b949e" font-weight="400">/ ${hardTotal}</tspan></text>
+    <rect x="0" y="102" width="372" height="8" rx="4" fill="#161b22"/>
+    <rect x="0" y="102" width="${Math.round((hardBarW / barWidth) * 372)}" height="8" rx="4" fill="#ff375f"/>
+  </g>
+</svg>`;
+}
+
 async function run() {
   const user = await fetchStats();
 
@@ -745,6 +865,15 @@ async function run() {
   console.log("✅ Successfully generated custom-activity.svg (local)");
 
   await updateStreakSVG(user, assetsDir);
+
+  try {
+    const lcData = await fetchLeetCodeStats(USERNAME);
+    const lcSVG = generateLeetCodeSVG(lcData, USERNAME);
+    fs.writeFileSync(path.join(assetsDir, "custom-leetcode.svg"), lcSVG);
+    console.log("✅ Successfully generated custom-leetcode.svg");
+  } catch (err) {
+    console.error("⚠️ Failed to generate custom-leetcode.svg:", err.message);
+  }
 
   await generateAnimatedIcons(assetsDir);
 }

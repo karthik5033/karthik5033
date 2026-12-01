@@ -7,41 +7,6 @@
 
 </div>
 
-<!-- MINION MYSTERY GAME .-->
-<div align="center">
-  <br/>
-  <h3>🕹️ Play a Mini-Game: Find the hidden Minion</h3>
-  <i>Only the most curious developers will find Bob... <br/> Dare to open a mystery box ?</i>
-  <br/><br/>
-  
-  <table width="80%">
-    <tr>
-      <td width="33%" align="center" valign="top">
-        <details>
-          <summary><b>📦 Mystery Box A</b></summary>
-          <br/>👨‍💻 <b>Wrong one !</b><br/>
-          <img src="./assets/hacker.gif" style="width: 100%; height: 140px; object-fit: cover; border-radius: 8px; margin-top: 10px;"/>
-        </details>
-      </td>
-      <td width="33%" align="center" valign="top">
-        <details>
-          <summary><b>📦 Mystery Box B</b></summary>
-          <br/>🎉 <b>YOU FOUND THEM</b><br/>
-          <img src="./assets/a1.webp" style="width: 100%; height: 140px; object-fit: cover; border-radius: 8px; margin-top: 10px;"/>
-        </details>
-      </td>
-      <td width="33%" align="center" valign="top">
-        <details>
-          <summary><b>📦 Mystery Box C</b></summary>
-          <br/>🍌 <b>WRONG MINION!</b><br/>
-          <img src="./assets/bbb.webp" style="width: 100%; height: 140px; object-fit: cover; border-radius: 8px; margin-top: 10px;"/>
-        </details>
-      </td>
-    </tr>
-  </table>
-  <br/>
-</div>
-
 <!-- ANIMATED WAVE -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FFD93D,50:FFC107,100:FF9800&section=header"/>
 
@@ -87,8 +52,8 @@ currently:
   <table border="0" cellpadding="0" cellspacing="0" width="100%">
     <tr>
       <td width="65%" valign="top" style="padding-right: 15px;">
-        <h3 style="margin-top: 0; color: #58a6ff;">🚀 Startup Journey</h3>
-        I'm currently building <b><a href="https://github.com/karthik5033/ATELIER" style="color: #e6edf3; text-decoration: none;">ATELIER</a></b> as a startup! 
+        <h3 style="margin-top: 0; color: #58a6ff;">🚀 What I'm Building</h3>
+        I'm currently building <b><a href="https://github.com/karthik5033/ATELIER" style="color: #e6edf3; text-decoration: none;">ATELIER</a></b>! 
         It's a premium, curated storefront for ultra-high-end landing page templates featuring cinematic, scroll-synced image sequences for an immersive experience. <br><br>
         👉 <a href="https://landing-page-store-zeta.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge&logoColor=black" alt="Visit Live App" style="vertical-align: middle; height: 22px; border-radius: 4px;"/></a>
       </td>
@@ -109,12 +74,13 @@ currently:
 <table border="1" bordercolor="#30363d" cellpadding="15" width="100%" style="border-collapse: collapse;">
 <tr>
   <td width="50%" valign="top">
-    <img src="./assets/icon-docker.svg" width="90" align="left" style="margin-right: 15px;" alt="Docker">
-    <a href="https://github.com/karthik5033/DeviceDNA" style="text-decoration: none; font-size: 16px;"><b>DeviceDNA</b></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">IoT Cybersecurity Platform</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Software-defined cybersecurity platform purpose-built for IoT point-networks to actively detect, analyze, and isolate system anomalies.</p>
+    <img src="./assets/icon-react.svg" width="90" align="left" style="margin-right: 15px;" alt="React">
+    <a href="https://github.com/karthik5033/Auralis" style="text-decoration: none; font-size: 16px;"><b>Auralis</b></a>
+    <a href="https://auralis-six-eta.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
+    <span style="font-size: 13px; color: #c9d1d9;">Orbital Debris Mission Control</span><br>
+    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Real-time orbital debris tracking and collision probability modeling with autonomous agents negotiating conjunction maneuvers across orbital shells.</p>
     <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">Python &bull; Next.js</span>
+    <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; Multi-Agent AI</span>
   </td>
   <td width="50%" valign="top">
     <img src="./assets/icon-javascript.svg" width="90" align="left" style="margin-right: 15px;" alt="JavaScript">
@@ -138,38 +104,6 @@ currently:
     <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; Python &bull; JavaScript</span>
   </td>
   <td width="50%" valign="top">
-    <img src="./assets/icon-tensorflow.svg" width="90" align="left" style="margin-right: 15px;" alt="TensorFlow">
-    <a href="https://github.com/karthik5033/OncoVision" style="text-decoration: none; font-size: 16px;"><b>OncoVision</b></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">AI Brain Tumor Forecasting</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">AI-powered brain tumor progression forecasting system that segments MRI scans, predicts growth trajectories, and simulates treatment decisions.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">Computer Vision &bull; Python</span>
-  </td>
-</tr>
-
-<tr>
-  <td width="50%" valign="top">
-    <img src="./assets/icon-javascript.svg" width="90" align="left" style="margin-right: 15px;" alt="JavaScript">
-    <a href="https://github.com/karthik5033/linked-list-visual-debugger" style="text-decoration: none; font-size: 16px;"><b>Linked List Debugger</b></a>
-    <a href="https://linked-list-visual-debugger.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">Visual Algorithm Tool</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">An interactive, visual debugging environment for linked list operations to help developers understand memory management.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">JavaScript &bull; Data Structures</span>
-  </td>
-  <td width="50%" valign="top">
-    <img src="./assets/icon-numpy.svg" width="90" align="left" style="margin-right: 15px;" alt="Numpy">
-    <a href="https://github.com/karthik5033/CompostQA" style="text-decoration: none; font-size: 16px;"><b>CompostQA</b></a>
-    <a href="https://compost-qa-pro.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">Precision ML for Soil Health</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Analytical predictive system mapping complex laboratory inputs to robust compost maturity insights via machine learning data layers.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">Machine Learning &bull; Python</span>
-  </td>
-</tr>
-
-<tr>
-  <td width="50%" valign="top">
     <img src="./assets/icon-jenkins.svg" width="90" align="left" style="margin-right: 15px;" alt="Jenkins">
     <a href="https://github.com/karthik5033/MatterGen" style="text-decoration: none; font-size: 16px;"><b>MatterGen</b></a>
     <a href="https://material-science-el.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
@@ -177,6 +111,37 @@ currently:
     <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Framework accelerating novel stable crystalline structure discovery, massively improving testing workflows through generative architecture.</p>
     <div style="clear: both;"></div>
     <span style="font-size: 11px; color: #58a6ff;">AI &bull; Materials Science</span>
+  </td>
+</tr>
+
+<tr>
+  <td width="50%" valign="top">
+    <img src="./assets/icon-typescript.svg" width="90" align="left" style="margin-right: 15px;" alt="TypeScript">
+    <a href="https://github.com/karthik5033/HelixSign" style="text-decoration: none; font-size: 16px;"><b>HelixSign</b></a><br>
+    <span style="font-size: 13px; color: #c9d1d9;">Synthetic Biology Security</span><br>
+    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Adversarial steganography and provenance verification framework built for synthetic biology.</p>
+    <div style="clear: both;"></div>
+    <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; Cryptography</span>
+  </td>
+  <td width="50%" valign="top">
+    <img src="./assets/icon-prisma.svg" width="90" align="left" style="margin-right: 15px;" alt="Database">
+    <a href="https://github.com/karthik5033/EverLeafDB" style="text-decoration: none; font-size: 16px;"><b>EverLeafDB</b></a><br>
+    <span style="font-size: 13px; color: #c9d1d9;">Spatial DB &amp; Vector Search</span><br>
+    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">Urban tree lifecycle management on PostgreSQL + PostGIS + pgvector, with spatial queries and photo-based disease similarity search.</p>
+    <div style="clear: both;"></div>
+    <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; PostgreSQL &bull; PostGIS</span>
+  </td>
+</tr>
+
+<tr>
+  <td width="50%" valign="top">
+    <img src="./assets/icon-pytorch.svg" width="90" align="left" style="margin-right: 15px;" alt="PyTorch">
+    <a href="https://github.com/karthik5033/EchoSense" style="text-decoration: none; font-size: 16px;"><b>EchoSense</b></a>
+    <a href="https://frontend-omega-gray-44.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
+    <span style="font-size: 13px; color: #c9d1d9;">Topological ML Acoustic Detection</span><br>
+    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">A topological machine learning framework for structural damage precursor detection from smartphone acoustic emission signals.</p>
+    <div style="clear: both;"></div>
+    <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; Machine Learning</span>
   </td>
   <td width="50%" valign="top">
     <img src="./assets/icon-prisma.svg" width="90" align="left" style="margin-right: 15px;" alt="Prisma">
@@ -188,6 +153,28 @@ currently:
     <span style="font-size: 11px; color: #58a6ff;">Generative AI &bull; Full Stack</span>
   </td>
 </tr>
+
+<tr>
+  <td width="50%" valign="top">
+    <img src="./assets/icon-nodejs.svg" width="90" align="left" style="margin-right: 15px;" alt="Node.js">
+    <a href="https://github.com/karthik5033/CrimeIntel" style="text-decoration: none; font-size: 16px;"><b>CrimeIntel</b></a>
+    <a href="https://crimeintel-50044146268.development.catalystappsail.in"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
+    <span style="font-size: 13px; color: #c9d1d9;">Police Intelligence Platform</span><br>
+    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">An enterprise-grade intelligence dashboard and case management software designed for law enforcement to track suspects and analyze crime.</p>
+    <div style="clear: both;"></div>
+    <span style="font-size: 11px; color: #58a6ff;">Next.js &bull; Full Stack</span>
+  </td>
+  <td width="50%" valign="top">
+    <img src="./assets/icon-pytorch.svg" width="90" align="left" style="margin-right: 15px;" alt="PyTorch">
+    <a href="https://github.com/karthik5033/FairLearnAI" style="text-decoration: none; font-size: 16px;"><b>FairLearn AI</b></a>
+    <a href="https://fair-learn-ai.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
+    <span style="font-size: 13px; color: #c9d1d9;">AI Bias Mitigation</span><br>
+    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">An advanced machine learning framework designed to evaluate, visualize, and mitigate bias in predictive models.</p>
+    <div style="clear: both;"></div>
+    <span style="font-size: 11px; color: #58a6ff;">Python &bull; AI Fairness</span>
+  </td>
+</tr>
+
 <tr>
   <td width="50%" valign="top">
     <img src="./assets/icon-typescript.svg" width="90" align="left" style="margin-right: 15px;" alt="TypeScript">
@@ -199,17 +186,6 @@ currently:
     <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; AI</span>
   </td>
   <td width="50%" valign="top">
-    <img src="./assets/icon-react.svg" width="90" align="left" style="margin-right: 15px;" alt="React">
-    <a href="https://github.com/karthik5033/Super-Mario-Game" style="text-decoration: none; font-size: 16px;"><b>Super Mario</b></a>
-    <a href="https://super-mario-game-eight.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">Evolution of Computing Platformer</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">A 2D platformer taking players on a journey through the evolution of computing with dynamically generated levels rendered on HTML5 Canvas.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">TypeScript &bull; HTML5 Canvas</span>
-  </td>
-</tr>
-<tr>
-  <td width="50%" valign="top">
     <img src="./assets/icon-python.svg" width="90" align="left" style="margin-right: 15px;" alt="Python">
     <a href="https://github.com/karthik5033/Cephus" style="text-decoration: none; font-size: 16px;"><b>Trial AI</b></a>
     <a href="https://cephus-new.vercel.app/"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
@@ -217,34 +193,6 @@ currently:
     <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">An adversarial, multi-agent AI courtroom pitting LLMs against model predictions to identify proxy variables and disparate impact.</p>
     <div style="clear: both;"></div>
     <span style="font-size: 11px; color: #58a6ff;">Python &bull; Generative AI</span>
-  </td>
-  <td width="50%" valign="top">
-    <img src="./assets/icon-git.svg" width="90" align="left" style="margin-right: 15px;" alt="Git">
-    <a href="https://github.com/karthik5033/multithreaded-file-scanner" style="text-decoration: none; font-size: 16px;"><b>Multithreaded Scanner</b></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">High-Performance Concurrency</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">A high-performance concurrent file scanning utility built in C++ that leverages multithreading for rapid filesystem traversal and analysis.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">C++</span>
-  </td>
-</tr>
-<tr>
-  <td width="50%" valign="top">
-    <img src="./assets/icon-pytorch.svg" width="90" align="left" style="margin-right: 15px;" alt="PyTorch">
-    <a href="https://github.com/karthik5033/FairLearnAI" style="text-decoration: none; font-size: 16px;"><b>FairLearn AI</b></a>
-    <a href="https://fair-learn-ai.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">AI Bias Mitigation</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">An advanced machine learning framework designed to evaluate, visualize, and mitigate bias in predictive models.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">Python &bull; AI Fairness</span>
-  </td>
-  <td width="50%" valign="top">
-    <img src="./assets/icon-nodejs.svg" width="90" align="left" style="margin-right: 15px;" alt="Node.js">
-    <a href="https://github.com/karthik5033/CrimeIntel" style="text-decoration: none; font-size: 16px;"><b>CrimeIntel</b></a>
-    <a href="https://crimeintel-50044146268.development.catalystappsail.in"><img src="https://img.shields.io/badge/🌐_Visit_Live_App-FFD93D?style=for-the-badge" alt="Visit Live App" style="vertical-align: middle; margin-left: 8px; height: 20px; border-radius: 4px;"/></a><br>
-    <span style="font-size: 13px; color: #c9d1d9;">Police Intelligence Platform</span><br>
-    <p style="font-size: 12px; color: #8b949e; margin: 6px 0;">An enterprise-grade intelligence dashboard and case management software designed for law enforcement to track suspects and analyze crime.</p>
-    <div style="clear: both;"></div>
-    <span style="font-size: 11px; color: #58a6ff;">Next.js &bull; Full Stack</span>
   </td>
 </tr>
 </table>
@@ -263,6 +211,9 @@ currently:
 | [🎨 Parallax Card UI](https://github.com/karthik5033/parallax_card_ui) | Interactive 3D cards with mouse-hover parallax effects | Vue.js |
 | [🌊 Flood-Fill Visualizer](https://github.com/karthik5033/Flood-Fill-visualizer) | Real-time algorithm visualization with dynamic animations | React, TypeScript |
 | [🔧 Multithreaded File Scanner](https://github.com/karthik5033/multithreaded-file-scanner) | High-performance concurrent file scanning utility | C++ |
+| [🔗 Linked List Debugger](https://github.com/karthik5033/linked-list-visual-debugger) | Interactive visual debugging environment for linked list operations | JavaScript, Data Structures |
+| [🌱 CompostQA](https://github.com/karthik5033/CompostQA) | Precision ML system mapping laboratory inputs to compost maturity insights | Machine Learning, Python |
+| [🍄 Super Mario](https://github.com/karthik5033/Super-Mario-Game) | 2D platformer exploring the evolution of computing on HTML5 Canvas | TypeScript, HTML5 Canvas |
 
 </div>
 </details>
@@ -386,6 +337,13 @@ currently:
 
 <!-- ACTIVITY GRAPH (locally generated from real GitHub data) -->
 <img src="./assets/custom-activity.svg?v=1796134718686" width="95%"/>
+
+<br/><br/>
+
+<!-- LEETCODE STATS -->
+<a href="https://leetcode.com/u/karthik5033/" target="_blank">
+  <img src="https://leetcard.jacoblin.cool/karthik5033?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="70%"/>
+</a>
 
 </div>
 
