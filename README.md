@@ -333,10 +333,12 @@ currently:
 <!-- STREAK STATS & LEETCODE STATS -->
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
 <tr>
-  <td width="50%" align="center" valign="middle">
+  <td width="50%" align="center" valign="top">
+    <h3>🔥 GitHub Streak &amp; Contributions</h3>
     <img src="./assets/custom-streak.svg?v=1796166583205" width="98%" alt="GitHub Streak"/>
   </td>
-  <td width="50%" align="center" valign="middle">
+  <td width="50%" align="center" valign="top">
+    <h3>⚡ LeetCode Stats</h3>
     <a href="https://leetcode.com/u/karthik5033/" target="_blank">
       <img src="https://leetcard.jacoblin.cool/karthik5033?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="98%"/>
     </a>
