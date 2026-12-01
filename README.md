@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="./assets/test_cropped_basic.gif?v=1796134718686" alt="Karthik - Full Stack Developer & AI Enthusiast" width="100%" style="border-radius: 10px;"/>
+<img src="./assets/test_cropped_basic.gif?v=1796166583205" alt="Karthik - Full Stack Developer & AI Enthusiast" width="100%" style="border-radius: 10px;"/>
 
 
 
@@ -323,7 +323,7 @@ currently:
     <img src="./assets/minions-reaction.gif" width="95%" style="border-radius: 12px;" alt="Minions"/>
   </td>
   <td width="50%" align="center" valign="middle">
-    <img src="./assets/custom-stats.svg?v=1796134718686" alt="Top Languages" width="100%"/>
+    <img src="./assets/custom-stats.svg?v=1796166583205" alt="Top Languages" width="100%"/>
   </td>
 </tr>
 </table>
@@ -334,7 +334,7 @@ currently:
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
 <tr>
   <td width="50%" align="center" valign="middle">
-    <img src="./assets/custom-streak.svg?v=1796134718686" width="98%" alt="GitHub Streak"/>
+    <img src="./assets/custom-streak.svg?v=1796166583205" width="98%" alt="GitHub Streak"/>
   </td>
   <td width="50%" align="center" valign="middle">
     <a href="https://leetcode.com/u/karthik5033/" target="_blank">
@@ -347,7 +347,7 @@ currently:
 <br/><br/>
 
 <!-- ACTIVITY GRAPH (locally generated from real GitHub data) -->
-<img src="./assets/custom-activity.svg?v=1796134718686" width="95%"/>
+<img src="./assets/custom-activity.svg?v=1796166583205" width="95%"/>
 
 </div>
 
@@ -360,7 +360,7 @@ currently:
 
 <div align="center">
   <br/>
-  <img alt="github contribution matrix" src="./assets/custom-contributions.svg?v=1796134718686" width="100%" />
+  <img alt="github contribution matrix" src="./assets/custom-contributions.svg?v=1796166583205" width="100%" />
 </div>
 
 <!-- ANIMATED DIVIDER -->
